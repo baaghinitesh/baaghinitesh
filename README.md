@@ -1,5 +1,9 @@
 <div align="center">
 
+<a href="https://www.launchyourconcept.com/">
+  <img src="https://raw.githubusercontent.com/baaghinitesh/EduTest-data/master/assets/launch-your-concept-logo.png" alt="Launch Your Concept" width="76" />
+</a>
+
 # Hi, I'm Nitesh Jha 👋
 
 ### Founder & CEO at [Launch Your Concept](https://www.launchyourconcept.com/) · Full-Stack & AI Engineer · Educator
@@ -11,7 +15,7 @@
 [![Website](https://img.shields.io/badge/Launch%20Your%20Concept-0F172A?style=for-the-badge&logo=googlechrome&logoColor=38BDF8)](https://www.launchyourconcept.com/)
 [![PrepGuide](https://img.shields.io/badge/PrepGuide%20Lite-1E3A8A?style=for-the-badge&logo=bookstack&logoColor=white)](https://prepguide.launchyourconcept.com/)
 [![Guide My Prep](https://img.shields.io/badge/Guide%20My%20Prep-0369A1?style=for-the-badge&logo=googlescholar&logoColor=white)](https://guidemyprep.com/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nitesh-jha-3a2127210)
+[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nitesh-jha-3a2127210)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/baaghinitesh)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@launchyourconcept)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:baaghinitesh@gmail.com)
@@ -24,35 +28,72 @@
 
 - 💼 **Founder & CEO** at **[Launch Your Concept](https://www.launchyourconcept.com/)** — an Udyam-registered software product development company in Kolkata building websites, mobile apps, SaaS platforms, and AI tools.
 - 🎓 **EdTech Builder & Educator** running **[PrepGuide Lite](https://prepguide.launchyourconcept.com/)** (free online exam prep for Classes 1–12 & competitive exams) and **[Guide My Prep](https://guidemyprep.com/)** (hybrid coaching institute in Behala, Kolkata).
-- 💻 **What I do:** Architect and ship end-to-end systems across **Next.js, MERN, TypeScript, React Native, Electron, and Python/FastAPI**, backed by edge and cloud-native infrastructure.
+- 💻 **What I do:** Architect and ship end-to-end systems across **Next.js, MERN, TypeScript, React Native, Electron, Java, and Python/FastAPI**, backed by edge and cloud-native infrastructure.
 - 🤖 **Currently exploring:** **AI Engineering** — autonomous agents, RAG pipelines, OAuth 2.1 Remote MCP servers, and local open-source LLM fine-tuning & inference.
 - 🎯 **What drives me:** High-impact products that solve real-world problems—built for reliability, craft, and scale.
 - 💬 **Ask me about:** System design, full-stack architecture, mobile/desktop apps, EdTech platforms, and taking a product from raw idea to production.
 
 ---
 
-## 🏢 My Company — [Launch Your Concept](https://www.launchyourconcept.com/)
+## 🏢 My Ecosystem & Ventures
 
-> **Where Ideas Become Products** — Full-service software product development studio based in Kolkata, India (`UDYAM-WB-18-0198064`), delivering globally.
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://www.launchyourconcept.com/">
+        <img src="https://raw.githubusercontent.com/baaghinitesh/EduTest-data/master/assets/launch-your-concept-logo.png" alt="Launch Your Concept" width="72" height="72" />
+      </a>
+      <br />
+      <b><a href="https://www.launchyourconcept.com/">Launch Your Concept</a></b>
+      <br />
+      <sub>Software Product Development Studio</sub>
+      <br />
+      <sub><code>UDYAM-WB-18-0198064</code></sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://prepguide.launchyourconcept.com/">
+        <img src="https://raw.githubusercontent.com/baaghinitesh/EduTest-data/master/assets/prepguide-icon.png" alt="PrepGuide Lite" width="72" height="72" />
+      </a>
+      <br />
+      <b><a href="https://prepguide.launchyourconcept.com/">PrepGuide Lite</a></b>
+      <br />
+      <sub>Free Online Exam Prep &amp; MCP Platform</sub>
+      <br />
+      <sub>1,860+ Tests · 72,700+ Questions</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://guidemyprep.com/">
+        <img src="https://raw.githubusercontent.com/baaghinitesh/EduTest-data/master/assets/guide-my-prep-logo.png" alt="Guide My Prep" width="72" height="72" />
+      </a>
+      <br />
+      <b><a href="https://guidemyprep.com/">Guide My Prep</a></b>
+      <br />
+      <sub>Hybrid Coaching &amp; 4-Portal EdTech ERP</sub>
+      <br />
+      <sub>Behala Chowrasta, Kolkata</sub>
+    </td>
+  </tr>
+</table>
+</div>
 
-- **Core Focus:** Custom Web Platforms (Next.js / React), Cross-Platform Mobile Apps (React Native & Expo), Multi-Tenant SaaS MVPs, AI Agents & Workflow Automation, and Ready-Made Production Codebases.
-- **Distribution:** Published across **Google Play Store**, **Microsoft Store**, and **Chrome Web Store**.
-- **Get in touch:** [launchyourconcept.com](https://www.launchyourconcept.com/) · [contact@launchyourconcept.com](mailto:contact@launchyourconcept.com)
+> **Launch Your Concept** (*Where Ideas Become Products*) builds custom Web Platforms (Next.js / React), Cross-Platform Mobile Apps (React Native & Expo), Multi-Tenant SaaS MVPs, AI Agents & Workflow Automation, and Ready-Made Production Codebases — published across **Google Play Store**, **Microsoft Store**, and **Chrome Web Store**.
+> Contact: [launchyourconcept.com](https://www.launchyourconcept.com/) · [contact@launchyourconcept.com](mailto:contact@launchyourconcept.com)
 
 ---
 
-## 🚀 Featured Products & Ventures
+## 🚀 Featured Products & Shipped Systems
 
-### ✨ Flagship Platforms & Own Products
+### ✨ Flagship Products
 
-| Project | Description | Key Highlights |
-| :--- | :--- | :--- |
-| 📘 **[PrepGuide Lite](https://prepguide.launchyourconcept.com/)** | 100% free Indian school (Classes 1–12) & competitive exam preparation platform ([Data Repo](https://github.com/baaghinitesh/EduTest-data)) | 1,860+ mock tests, 72,700+ questions, KaTeX notes & formulas, offline PWA, OAuth 2.1 Remote MCP Server |
-| 🎓 **[Guide My Prep](https://guidemyprep.com/)** | Hybrid coaching institute in Behala, Kolkata & 4-Portal EdTech ERP ([Showcase Repo](https://github.com/baaghinitesh/GuideMyPrep)) | Next.js 16, Express, MongoDB, React Native — Admin CRM, Timetable Solver, Daily DPPs & OMR/CBT Portal |
-| 💻 **[Nexora](https://play.google.com/store/apps/details?id=com.nexoracli)** | Universal wireless PC remote control suite ([Desktop Releases](https://github.com/baaghinitesh/Nexora-desktop-release)) | React Native/Expo mobile + Electron/Node.js server — mouse, keyboard, clipboard sync & file transfer |
-| ⚡ **[Flash Tools](https://flash.launchyourconcept.com/)** | Privacy-first browser utility platform with 60+ tools | 100% client-side PDF, image, video, audio, AI & dev utilities with zero server uploads |
+| Logo | Project | Description | Key Highlights |
+| :---: | :--- | :--- | :--- |
+| <img src="https://raw.githubusercontent.com/baaghinitesh/EduTest-data/master/assets/prepguide-icon.png" width="32" alt="PrepGuide" /> | **[PrepGuide Lite](https://prepguide.launchyourconcept.com/)** | Free Indian school (Classes 1–12) & competitive exam prep ([Data Repo](https://github.com/baaghinitesh/EduTest-data)) | 1,860+ mock tests, 72,700+ Qs, KaTeX notes & formulas, offline PWA, OAuth 2.1 Remote MCP Server |
+| <img src="https://raw.githubusercontent.com/baaghinitesh/EduTest-data/master/assets/guide-my-prep-logo.png" width="32" alt="Guide My Prep" /> | **[Guide My Prep](https://guidemyprep.com/)** | Hybrid coaching center & 4-Portal EdTech ERP ([Showcase Repo](https://github.com/baaghinitesh/GuideMyPrep)) | Next.js 16, Express, MongoDB, React Native — Admin CRM, Timetable Solver, Daily DPPs & OMR/CBT |
+| 💻 | **[Nexora](https://play.google.com/store/apps/details?id=com.nexoracli)** | Universal wireless PC remote control suite ([Desktop Releases](https://github.com/baaghinitesh/Nexora-desktop-release)) | React Native/Expo mobile + Electron/Node.js server — mouse, keyboard, clipboard & file transfer |
+| ⚡ | **[Flash Tools](https://flash.launchyourconcept.com/)** | Privacy-first browser utility suite (60+ tools) | 100% client-side PDF, image, video, audio, AI & dev utilities with zero server uploads |
 
-### 🌍 Shipped Client & Production Systems
+### 🌍 Client & Production Platforms
 
 | Platform | Category | Overview |
 | :--- | :--- | :--- |
@@ -69,7 +110,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Java](https://custom-icon-badges.demolab.com/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -103,9 +144,9 @@
 
 **Cloud, DevOps & Tools**
 
+![AWS](https://custom-icon-badges.demolab.com/badge/AWS-232F3E?style=for-the-badge&logo=aws&logoColor=FF9900)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
@@ -121,16 +162,16 @@
 
 <div align="center">
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=baaghinitesh&show_icons=true&theme=blue_navy&hide_border=false&count_private=true" alt="Nitesh Jha GitHub Stats" />
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=baaghinitesh&theme=blue_navy&hide_border=false&layout=compact" alt="Top Languages" />
+<img height="170em" src="https://github-readme-stats-fast.vercel.app/api?username=baaghinitesh&show_icons=true&theme=tokyonight&hide_border=false&count_private=true" alt="Nitesh Jha GitHub Stats" />
+<img height="170em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=baaghinitesh&theme=tokyonight&hide_border=false&layout=compact" alt="Top Languages" />
 
 <br />
 
-<img src="https://nirzak-streak-stats.vercel.app/?user=baaghinitesh&theme=blue_navy&hide_border=false" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=baaghinitesh&theme=tokyonight&hide_border=false" alt="GitHub Streak" />
 
 <br />
 
-<img src="https://github-profile-trophy.vercel.app/?username=baaghinitesh&theme=onedark&no-frame=false&no-bg=true&margin-w=6&row=1&column=6" alt="GitHub Trophies" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=baaghinitesh&theme=tokyo-night&hide_border=false" alt="Contribution Activity Graph" />
 
 <br />
 
@@ -144,7 +185,7 @@
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/nitesh-jha-3a2127210)
+[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/nitesh-jha-3a2127210)
 [![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/baaghinitesh)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtube.com/@launchyourconcept)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/niteshjha8420)
@@ -155,6 +196,6 @@
 
 <br />
 
-[![Profile Views](https://visitcount.itsvg.in/api?id=baaghinitesh&icon=0&color=0)](https://visitcount.itsvg.in)
+![Profile Views](https://komarev.com/ghpvc/?username=baaghinitesh&color=38bdf8&style=for-the-badge)
 
 </div>
